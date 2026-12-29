@@ -1,5 +1,7 @@
 # After Hours Intake Form Builder
 
+A Claude skill by Aryanmouli Cherupalli.
+
 Author: Aryanmouli Cherupalli
 
 Designs an after hours intake form from the information a business needs, listing each field, why it is asked, and what happens next for the caller.
